@@ -1,0 +1,14 @@
+{
+  "name": "atividade-cypher-spotify-joao",
+  "version": "1.0.0",
+  "description": "Atividade de Banco de Dados II",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "csv-parser": "^3.2.1",
+    "neo4j-driver": "^6.3.2"
+  }
+}
